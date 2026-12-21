@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karthik Reddy Duddukunta | Data Scientist &amp; AI Researcher</title>
+<title>Karthik Reddy Duddukunta | Data Scientist, ML Engineer &amp; AI Researcher</title>
 <meta name="author" content="Karthik Reddy Duddukunta">
 <meta name="theme-color" content="#f8f6f2">
-<meta name="description" content="Karthik Reddy Duddukunta — Data Science researcher specializing in deep learning, computer vision, causal inference, and foundation-model annotation systems applied to environmental monitoring, sustainability analytics, and infrastructure science.">
+<meta name="description" content="Karthik Reddy Duddukunta — Data Scientist and ML engineer (MS Data Science, Montclair State University) building agentic AI systems, Text-to-SQL agents, causal inference and forecasting models, and computer vision pipelines, with peer-reviewed research in environmental AI.">
 <meta name="keywords" content="Karthik Reddy Duddukunta, data science, AI research, computer vision, causal inference, oriented bounding boxes, auto-labelling, YOLOv8-OBB, Grounding DINO, SAM, environmental AI, CESAC, Montclair State University">
 <meta property="og:title" content="Karthik Reddy Duddukunta | Data Scientist &amp; AI Researcher">
 <meta property="og:description" content="Research portfolio spanning environmental AI, causal inference, computer vision, and foundation-model annotation systems — with peer-reviewed publications and end-to-end ML platforms.">
@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Karthik Reddy Duddukunta",
-  "jobTitle": "Data Scientist & AI Researcher",
+  "jobTitle": "Data Scientist & Machine Learning Engineer",
   "email": "mailto:dukarthikreddy@gmail.com",
   "telephone": "+1-551-655-3340",
   "address": {"@type": "PostalAddress", "addressRegion": "NJ", "addressCountry": "US"},
@@ -42,7 +42,7 @@
   "knowsAbout": [
     "Machine Learning", "Deep Learning", "Computer Vision", "Oriented Bounding Box Detection",
     "Causal Inference", "Double Machine Learning", "Time-Series Forecasting",
-    "Retrieval-Augmented Generation", "Active Learning", "Geospatial Analytics",
+    "Retrieval-Augmented Generation", "Agentic AI", "Text-to-SQL", "Active Learning", "Geospatial Analytics",
     "Climate Risk Modeling", "Explainable AI", "Sustainability Analytics"
   ],
   "url": "https://karthikreddy1010.github.io/Karthik-Reddy-Duddukunta/",
@@ -79,8 +79,9 @@ a{color:inherit}
 img,canvas{max-width:100%;display:block}
 
 /* ---------- chrome ---------- */
-.cursor{position:fixed;top:0;left:0;width:8px;height:8px;background:var(--rust);border-radius:50%;pointer-events:none;z-index:9999;will-change:transform;transform:translate3d(-100px,-100px,0) translate(-50%,-50%);transition:width .2s var(--e),height .2s var(--e),opacity .2s}
-.cursor-ring{position:fixed;top:0;left:0;width:34px;height:34px;border:1.5px solid var(--rust);border-radius:50%;pointer-events:none;z-index:9998;will-change:transform;transform:translate3d(-100px,-100px,0) translate(-50%,-50%);opacity:.4;transition:width .2s var(--e),height .2s var(--e),opacity .2s}
+/* custom cursor removed */
+.cursor-removed{position:fixed;top:0;left:0;width:8px;height:8px;background:var(--rust);border-radius:50%;pointer-events:none;z-index:9999;will-change:transform;transform:translate3d(-100px,-100px,0) translate(-50%,-50%);transition:width .2s var(--e),height .2s var(--e),opacity .2s}
+.cursor-ring-removed{position:fixed;top:0;left:0;width:34px;height:34px;border:1.5px solid var(--rust);border-radius:50%;pointer-events:none;z-index:9998;will-change:transform;transform:translate3d(-100px,-100px,0) translate(-50%,-50%);opacity:.4;transition:width .2s var(--e),height .2s var(--e),opacity .2s}
 #prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--rust),var(--rust-l));z-index:9997;width:0;transform-origin:left;will-change:width}
 #btt{position:fixed;bottom:1.75rem;right:1.75rem;width:46px;height:46px;border-radius:50%;background:var(--rust);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.85rem;box-shadow:0 6px 20px rgba(196,82,42,.34);z-index:400;opacity:0;transform:translateY(14px) scale(.9);pointer-events:none;transition:opacity .35s var(--e),transform .35s var(--e),background .2s}
 #btt.show{opacity:1;transform:none;pointer-events:auto}
@@ -359,6 +360,26 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
 .ri{opacity:0;transform:translateY(24px);transition:opacity .66s var(--e),transform .66s var(--e)}
 .ri.vis{opacity:1;transform:none}
 
+
+/* ---------- hero 'currently' panel ---------- */
+.now{list-style:none;display:flex;flex-direction:column;gap:1.05rem}
+.now li{display:flex;gap:.85rem;align-items:flex-start}
+.now .nd{width:9px;height:9px;border-radius:50%;background:var(--border-h);margin-top:.42rem;flex-shrink:0}
+.now .nd.live{background:var(--sage);box-shadow:0 0 0 4px var(--sage-dim);animation:pulse 2.4s var(--e2) infinite}
+.now .nd.rv{background:var(--a-xai)}
+.now .nd.rs{background:var(--rust)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px var(--sage-dim)}50%{box-shadow:0 0 0 7px rgba(61,107,58,.05)}}
+.now strong{display:block;font-size:.875rem;color:var(--ink);font-weight:700;line-height:1.35}
+.now span.nt{display:block;font-size:.79rem;color:var(--muted);line-height:1.55;margin-top:.12rem}
+/* ---------- status chips ---------- */
+.badge.live{background:var(--sage-dim);color:var(--sage)}
+.badge.live::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sage);margin-right:.4rem;vertical-align:middle;position:relative;top:-1px}
+.pstat{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.8px;text-transform:uppercase;color:var(--a-xai);background:color-mix(in srgb,var(--a-xai) 10%,transparent);border:1px solid color-mix(in srgb,var(--a-xai) 22%,transparent);padding:.14rem .55rem;border-radius:50px;margin-bottom:.45rem}
+.pgrp{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--slate);text-transform:uppercase;letter-spacing:1.8px;margin:0 0 1rem;display:flex;align-items:center;gap:.7rem}
+.pgrp::after{content:'';flex:1;height:1px;background:var(--border)}
+.pgrp.next{margin-top:2.4rem}
+.pub.sub::before{background:var(--a-xai)}
+
 /* ---------- responsive ---------- */
 @media(max-width:1040px){
   .nav-links a{padding:.5rem .7rem;font-size:.805rem}
@@ -377,6 +398,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
 }
 @media(max-width:600px){
   :root{--gut:1rem}
+  .pgrp{margin-left:0}
   h1{font-size:2.5rem;letter-spacing:-1.2px}
   section{padding:4.5rem 0}
   .hi{padding:3rem var(--gut)}
@@ -420,8 +442,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
 </head>
 <body>
 
-<div class="cursor" id="cur" aria-hidden="true"></div>
-<div class="cursor-ring" id="ring" aria-hidden="true"></div>
 <div id="prog" aria-hidden="true"></div>
 <button id="btt" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 
@@ -453,41 +473,40 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
   <canvas id="hc" aria-hidden="true"></canvas>
   <div class="hi">
     <div>
-      <div class="hlbl">Data Scientist &amp; AI Researcher</div>
+      <div class="hlbl">Data Scientist · ML Engineer · AI Researcher</div>
       <h1><span class="wl"><span style="animation-delay:.05s">Karthik Reddy</span></span><span class="wl"><span style="animation-delay:.18s"><em>Duddukunta</em></span></span></h1>
-      <div class="goalbanner"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i> Open to Research Scientist · PhD · MS (Research) roles in AI × Environmental Science</div>
-      <p class="hdesc">MS Data Science @ Montclair State University · Research Assistant at CESAC. Building predictive models, causal inference systems, agentic RAG pipelines, and computer vision architectures that turn complex data into real-world impact.</p>
+      <div class="goalbanner"><i class="fas fa-briefcase" aria-hidden="true"></i> Open to Data Scientist &amp; ML Engineer roles and PhD positions · from January 2027</div>
+      <p class="hdesc">MS Data Science (2025 – 2026) at Montclair State University and Research Assistant at CESAC. I build agentic AI systems, Text-to-SQL agents, causal inference and forecasting models, and computer vision pipelines that turn messy data into decisions.</p>
       <div class="hacts">
         <a href="#projects" class="bp"><i class="fas fa-flask" aria-hidden="true"></i> View Projects</a>
         <a href="#contact" class="bo"><i class="fas fa-paper-plane" aria-hidden="true"></i> Get in Touch</a>
       </div>
       <div class="brow">
-        <a href="Karthik_Reddy_Resume.pdf" class="bres" download><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download Resume</a>
-        <a href="Karthik_Reddy_Research_CV.pdf" class="bres" download><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download Research CV</a>
+        <a href="Karthik_Reddy_Resume.pdf" class="bres" download><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Resume · Industry</a>
+        <a href="Karthik_Reddy_Research_CV.pdf" class="bres" download><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Research CV · PhD &amp; R&amp;D</a>
       </div>
       <div class="hstats">
         <div class="sc2"><div class="sn" data-v="4.0">4.0</div><div class="sl">MS GPA</div></div>
         <div class="sc2"><div class="sn" data-v="5">5</div><div class="sl">Publications</div></div>
-        <div class="sc2"><div class="sn" data-v="10+">10+</div><div class="sl">Mentored</div></div>
-        <div class="sc2"><div class="sn" data-v="10M+">10M+</div><div class="sl">Records Handled</div></div>
+        <div class="sc2"><div class="sn" data-v="3">3</div><div class="sl">Submitted</div></div>
+        <div class="sc2"><div class="sn" data-v="1.5+">1.5+</div><div class="sl">Yrs Research</div></div>
       </div>
     </div>
     <div class="hcard">
-      <div class="hct">// Core Expertise</div>
-      <div class="sbi"><div class="sbl"><span>Machine Learning</span><span>95%</span></div><div class="sbt"><div class="sbf" style="width:95%;transition-delay:.05s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Data Pipelines</span><span>93%</span></div><div class="sbt"><div class="sbf" style="width:93%;transition-delay:.12s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Deep Learning / NLP</span><span>91%</span></div><div class="sbt"><div class="sbf" style="width:91%;transition-delay:.19s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Statistical Analysis</span><span>89%</span></div><div class="sbt"><div class="sbf" style="width:89%;transition-delay:.26s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Computer Vision</span><span>87%</span></div><div class="sbt"><div class="sbf" style="width:87%;transition-delay:.33s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Causal Inference / Agentic RAG</span><span>85%</span></div><div class="sbt"><div class="sbf" style="width:85%;transition-delay:.4s"></div></div></div>
-      <div class="sbi"><div class="sbl"><span>Climate / Geospatial AI</span><span>83%</span></div><div class="sbt"><div class="sbf" style="width:83%;transition-delay:.47s"></div></div></div>
+      <div class="hct">// Currently</div>
+      <ul class="now">
+        <li><span class="nd live" aria-hidden="true"></span><div><strong>Building DataPilot</strong><span class="nt">A governed AI data analyst agent: LangGraph Text-to-SQL, validated read-only SQL, MCP tools</span></div></li>
+        <li><span class="nd rv" aria-hidden="true"></span><div><strong>3 manuscripts submitted</strong><span class="nt">Machine Vision and Applications · Computers and Electronics in Agriculture · IEEE T-ITS</span></div></li>
+        <li><span class="nd rs" aria-hidden="true"></span><div><strong>Research Assistant, CESAC</strong><span class="nt">Survival analysis, energy and sustainability analytics · since May 2025</span></div></li>
+        <li><span class="nd" aria-hidden="true"></span><div><strong>MS Data Science, final semester</strong><span class="nt">Montclair State University · 2025 – 2026 · GPA 4.00</span></div></li>
+      </ul>
       <div class="hdiv"></div>
       <div class="mi2">
         <div><i class="fas fa-map-marker-alt" aria-hidden="true"></i>New Jersey, USA</div>
         <div><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:dukarthikreddy@gmail.com">dukarthikreddy@gmail.com</a></div>
         <div><i class="fab fa-github" aria-hidden="true"></i><a href="https://github.com/Karthikreddy1010" target="_blank" rel="noopener">github.com/Karthikreddy1010</a></div>
         <div><i class="fas fa-graduation-cap" aria-hidden="true"></i>Montclair State University</div>
-        <div><i class="fas fa-book-open" aria-hidden="true"></i><a href="https://scholar.google.com/scholar?q=Karthik+Reddy+Duddukunta" target="_blank" rel="noopener">Google Scholar</a></div>
+        <div><i class="fas fa-book-open" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=077pl3oAAAAJ" target="_blank" rel="noopener">Google Scholar</a></div>
       </div>
     </div>
   </div>
@@ -503,17 +522,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     <div class="abg rg">
       <div class="abt">
         <p>I'm a Data Science graduate student and Research Assistant at the <strong>Clean Energy and Sustainability Analytics Center (CESAC)</strong> at Montclair State University. My work sits at the intersection of predictive analytics, machine learning, and sustainability science.</p>
-        <p>I specialize in building end-to-end ML systems — from ingestion and feature engineering to model deployment and stakeholder communication — applied across workforce planning, climate-driven energy patterns, and environmental AI at scale (10M+ records).</p>
+        <p>I specialize in building end-to-end ML systems — from ingestion and feature engineering to model deployment and stakeholder communication — applied across workforce planning, climate-driven energy patterns, and environmental AI.</p>
         <div class="hb">"Turning messy institutional data into decisions that matter — for energy, environment, and people."</div>
         <p>My current research spans deep learning for environmental monitoring and multimodal AI systems — from causal inference on energy pricing behavior to computer vision pipelines for infrastructure risk screening, and the annotation tooling that makes those datasets possible — alongside peer-reviewed work in climate hazard modeling and healthcare AI.</p>
-        <p>Beyond research, I mentor 10+ high school and master's students, lead five project teams as technical lead, and represent CESAC at policy and industry conferences.</p>
+        <p>Right now I'm building <strong>DataPilot</strong>, a governed AI data analyst agent, and have three manuscripts submitted to journals. Beyond research, I mentor 5+ high school and graduate students, lead five project teams as technical lead, and represent CESAC at policy and industry conferences.</p>
+        <p>I'm in the final semester of my MS and looking for <strong>Data Scientist and ML Engineer roles</strong>, and <strong>PhD positions</strong> in AI, starting January 2027.</p>
       </div>
       <div>
         <div class="ecards">
           <div class="ec">
             <div class="edeg">Master of Science — Data Science</div>
             <div class="eschool">Montclair State University, New Jersey, USA</div>
-            <div class="emeta"><span class="badge">2025 – Present</span><span class="badge g">CGPA: 4.00 / 4.00</span></div>
+            <div class="emeta"><span class="badge">2025 – 2026</span><span class="badge g">CGPA: 4.00 / 4.00</span></div>
           </div>
           <div class="ec">
             <div class="edeg">B.Tech — Computer Science &amp; Engineering</div>
@@ -530,68 +550,23 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
   <div class="si">
     <div class="shd" data-n="02">
       <div class="stag">02 — Experience</div>
-      <h2>Work &amp; Research</h2>
-      <p class="slead">Applied research and analytics at the nexus of data science, sustainability, and AI.</p>
+      <h2>Research Experience</h2>
+      <p class="slead">Applied research and analytics at the nexus of data science, sustainability, and AI. Independent platforms such as DataPilot, ElectricAI and PoleAnnotator AI are under Projects.</p>
     </div>
     <div class="etl rg">
-      <div class="ei">
-        <div class="ecard">
-          <div class="ehdr"><div class="erole">Automatic Labelling — PoleAnnotator AI Annotation Platform</div><span class="edate">Sep 2026 – Present</span></div>
-          <div class="eorg">Independent Research Platform · Grounding DINO, SAM 3, Qwen3-VL, FastAPI</div>
-          <ul class="ebul">
-            <li>Designed and built a <strong>local, Roboflow-style OBB annotation and auto-labelling platform</strong> for electric utility pole detection, running entirely on-host so proprietary imagery never leaves the machine.</li>
-            <li>Engineered a <strong>six-stage verification pipeline</strong> — Grounding DINO proposal → IoU deduplication → SAM 3 segmentation (SAM 2.1 fallback) → geometry QA → gated <strong>Qwen3-VL-8B</strong> semantic classification → decision engine — that fuses four independent signals into an ACCEPT / REVIEW / REJECT verdict and flags inter-signal disagreement explicitly.</li>
-            <li>Built the full stack: a <strong>FastAPI</strong> backend and a high-DPI <strong>HTML5 Canvas SPA</strong> with 4-corner OBB editing, centroid rotation, cursor-centred zoom/pan, and action-granular undo/redo.</li>
-            <li>Implemented a <strong>differential learning loop</strong> that preserves raw model predictions untouched, diffs every human correction against the AI suggestion, and archives the result as an active-learning record with a priority queue over difficult images.</li>
-            <li>Shipped a background <strong>batch auto-labelling engine</strong> with live statistics, pause/resume/cancel, and fail-fast aborts on mid-run model loss instead of silently writing empty annotations.</li>
-            <li>Hardened for real use: two install tiers from one pin set, graceful degradation when AI models are absent, validated <strong>YOLO-OBB export</strong> (coordinate range plus signed-shoelace winding checks), Docker Compose deployment, and CI across Python 3.11 and 3.13.</li>
-          </ul>
-          <div class="echips"><span class="echip">Grounding DINO</span><span class="echip">SAM 3</span><span class="echip">Qwen3-VL-8B</span><span class="echip">YOLOv8-OBB</span><span class="echip">FastAPI</span><span class="echip">Canvas</span><span class="echip">Docker</span><span class="echip">Active Learning</span></div>
-        </div>
-      </div>
-      <div class="ei">
-        <div class="ecard">
-          <div class="ehdr"><div class="erole">ElectricAI — Energy Cost Intelligence &amp; Predictive Analytics Platform</div><span class="edate">May 2026 – Present</span></div>
-          <div class="eorg">Independent Research Platform · Causal Inference, Forecasting &amp; Agentic RAG</div>
-          <ul class="ebul">
-            <li>Independently designed and built a full-stack energy intelligence platform (<strong>React/TypeScript, FastAPI</strong>) with electricity-bill analytics, regional benchmarking, and forecasting visualizations.</li>
-            <li>Quantified electricity price elasticity using <strong>DoWhy and EconML Double Machine Learning</strong>, stating causal assumptions explicitly at the identification step and using cross-fitting so flexible ML models absorb confounding without biasing the treatment effect.</li>
-            <li>Controlled for <strong>weather confounding (HDD/CDD)</strong> — the common cause driving both consumption and seasonal price — which is what separates a genuine behavioural price response from a thermostat response.</li>
-            <li>Benchmarked demand forecasting model families — <strong>XGBoost, Prophet, and SARIMAX</strong> — head-to-head across seasonal and regional regimes, deliberately pitting different inductive biases against each other rather than defaulting to one.</li>
-            <li>Architected an agentic <strong>RAG pipeline (LangGraph, LangChain)</strong> as a stateful graph for query routing, evidence retrieval, and claim validation, with a provider abstraction spanning cloud and self-hosted LLMs.</li>
-            <li>Deployed with PostgreSQL, Redis, and Celery for background task orchestration, all containerized with Docker.</li>
-          </ul>
-          <div class="echips"><span class="echip">DoWhy</span><span class="echip">EconML</span><span class="echip">Double ML</span><span class="echip">Prophet</span><span class="echip">SARIMAX</span><span class="echip">LangGraph</span><span class="echip">React/TS</span><span class="echip">PostgreSQL</span><span class="echip">Celery</span></div>
-        </div>
-      </div>
       <div class="ei">
         <div class="ecard">
           <div class="ehdr"><div class="erole">Research Assistant</div><span class="edate">May 2025 – Present</span></div>
           <div class="eorg">Clean Energy &amp; Sustainability Analytics Center (CESAC) · Montclair State University, NJ</div>
           <ul class="ebul">
             <li>Developed predictive analytics models using <strong>Cox Proportional Hazards (Survival Analysis)</strong> on 5,000+ employee records to forecast retirement eligibility and workforce milestones.</li>
-            <li>Built end-to-end data pipelines — ingestion, preprocessing, feature engineering, model training, and validation — handling <strong>10M+ records</strong> on large-scale institutional datasets.</li>
+            <li>Built end-to-end data pipelines — ingestion, preprocessing, feature engineering, model training, and validation — on institutional datasets.</li>
             <li>Applied ML and statistical modeling to accounting and sustainability analytics, supporting energy efficiency optimization and institutional reporting accuracy.</li>
             <li>Performed EDA to identify trends in <strong>climate-driven energy consumption patterns</strong>, enabling data-backed sustainability planning strategies.</li>
             <li>Collaborated with interdisciplinary teams across policy, sustainability, and analytics to extract actionable insights from complex datasets.</li>
-            <li>Guided <strong>10+ students</strong> (high school and master's level) on ML, data analytics, and AI projects; led five master's-level research teams as technical lead.</li>
+            <li>Mentored <strong>5+ high school and graduate students</strong> on ML, data analytics, and AI projects; provided technical leadership to five master's-level project teams.</li>
           </ul>
           <div class="echips"><span class="echip">Survival Analysis</span><span class="echip">Cox PH</span><span class="echip">Python</span><span class="echip">SQL</span><span class="echip">Power BI</span><span class="echip">Data Pipelines</span></div>
-        </div>
-      </div>
-      <div class="ei">
-        <div class="ecard">
-          <div class="ehdr"><div class="erole">Utility Pole &amp; Wire Detection — Computer Vision Pipeline</div><span class="edate">2025 – Dec 2025</span></div>
-          <div class="eorg">Independent Research Project · YOLOv8-OBB, DINO, SAM, Active Learning</div>
-          <ul class="ebul">
-            <li>Developed a research pipeline for utility/electric pole detection and geometric characterization from high-resolution street-level imagery using <strong>YOLOv8 Oriented Bounding Boxes (OBB)</strong>, achieving <strong>mAP@50 = 0.95, Precision = 0.92, Recall = 0.90</strong>.</li>
-            <li>Chose oriented over axis-aligned boxes deliberately: a pole is thin and often tilted, so an axis-aligned box is mostly background and its IoU destabilises precisely as the lean — the quantity being measured — increases.</li>
-            <li>Estimated <strong>pole height and leaning angle</strong> from OBB major-axis orientation and image metadata, turning each detection into a physical measurement that thresholds into an automated structural-risk flag and a prioritised inspection queue.</li>
-            <li>Designed an automated annotation and quality-control workflow integrating foundation-model object discovery (<strong>Grounding DINO / SAM</strong>) to reduce manual labeling effort and scale dataset construction — later built out into the PoleAnnotator AI platform.</li>
-            <li>Built an <strong>active learning</strong> framework with tiled/sliced inference at native resolution, addressing the dominant recall failure mode: small, distant poles that whole-image downsampling erases entirely.</li>
-            <li>Analysed failure modes specific to mobile and Street View imagery — foliage and vehicle occlusion, frame-edge truncation, and thin low-contrast structures against bright sky — rather than reporting aggregate metrics alone.</li>
-          </ul>
-          <div class="echips"><span class="echip">YOLOv8-OBB</span><span class="echip">Grounding DINO</span><span class="echip">SAM</span><span class="echip">PyTorch</span><span class="echip">Tiled Inference</span><span class="echip">OpenCV</span></div>
         </div>
       </div>
     </div>
@@ -608,14 +583,14 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     <div class="sgrid rg">
       <div class="sg"><div class="sgico"><i class="fas fa-code" aria-hidden="true"></i></div><div class="sgt">Languages</div><div class="pills"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">TypeScript</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-brain" aria-hidden="true"></i></div><div class="sgt">Machine Learning &amp; AI</div><div class="pills"><span class="pill">PyTorch</span><span class="pill">Scikit-learn</span><span class="pill">TensorFlow</span><span class="pill">XGBoost</span><span class="pill">Random Forest</span><span class="pill">Survival Analysis</span><span class="pill">SHAP</span><span class="pill">Voting Regressor</span></div></div>
-      <div class="sg"><div class="sgico"><i class="fas fa-diagram-project" aria-hidden="true"></i></div><div class="sgt">Causal Inference &amp; Forecasting</div><div class="pills"><span class="pill">DoWhy</span><span class="pill">EconML</span><span class="pill">Double ML</span><span class="pill">Prophet</span><span class="pill">SARIMAX</span><span class="pill">Time-Series Forecasting</span></div></div>
-      <div class="sg"><div class="sgico"><i class="fas fa-robot" aria-hidden="true"></i></div><div class="sgt">LLMs &amp; Agentic Systems</div><div class="pills"><span class="pill">LangGraph</span><span class="pill">LangChain</span><span class="pill">RAG</span><span class="pill">Ollama / Qwen</span><span class="pill">Qwen3-VL</span><span class="pill">Vision-Language Models</span><span class="pill">Prompt Engineering</span></div></div>
+      <div class="sg"><div class="sgico"><i class="fas fa-diagram-project" aria-hidden="true"></i></div><div class="sgt">Causal Inference &amp; Forecasting</div><div class="pills"><span class="pill">DoWhy</span><span class="pill">EconML</span><span class="pill">Double ML</span><span class="pill">Prophet</span><span class="pill">SARIMAX</span><span class="pill">Time-Series Forecasting</span><span class="pill">Conformal Prediction</span><span class="pill">Quantile Regression</span></div></div>
+      <div class="sg"><div class="sgico"><i class="fas fa-robot" aria-hidden="true"></i></div><div class="sgt">LLMs &amp; Agentic Systems</div><div class="pills"><span class="pill">LangGraph</span><span class="pill">LangChain</span><span class="pill">RAG</span><span class="pill">Text-to-SQL</span><span class="pill">MCP</span><span class="pill">Ollama / Qwen</span><span class="pill">Qwen3-VL</span><span class="pill">Vision-Language Models</span><span class="pill">Prompt Engineering</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-language" aria-hidden="true"></i></div><div class="sgt">NLP &amp; Text</div><div class="pills"><span class="pill">spaCy</span><span class="pill">BERTopic</span><span class="pill">LDA</span><span class="pill">Hugging Face</span><span class="pill">BERT/T5</span><span class="pill">Transformers</span><span class="pill">NER</span><span class="pill">UMAP</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-eye" aria-hidden="true"></i></div><div class="sgt">Computer Vision</div><div class="pills"><span class="pill">EfficientNetV2</span><span class="pill">YOLOv8-OBB</span><span class="pill">U-Net / FCN</span><span class="pill">Semantic Segmentation</span><span class="pill">OpenCV</span><span class="pill">Grounding DINO</span><span class="pill">SAM 2.1 / SAM 3</span><span class="pill">Attention Mechanisms</span><span class="pill">MRFM</span><span class="pill">Tiled Inference</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-tags" aria-hidden="true"></i></div><div class="sgt">Data-Centric AI &amp; Annotation</div><div class="pills"><span class="pill">Active Learning</span><span class="pill">Auto-Labelling</span><span class="pill">Oriented Bounding Boxes</span><span class="pill">Human-in-the-Loop</span><span class="pill">Dataset QA</span><span class="pill">YOLO-OBB Export</span></div></div>
-      <div class="sg"><div class="sgico"><i class="fas fa-globe" aria-hidden="true"></i></div><div class="sgt">Geospatial &amp; Climate</div><div class="pills"><span class="pill">QGIS</span><span class="pill">ArcGIS</span><span class="pill">CMIP6</span><span class="pill">Spatial Statistics</span><span class="pill">VIF</span></div></div>
+      <div class="sg"><div class="sgico"><i class="fas fa-globe" aria-hidden="true"></i></div><div class="sgt">Geospatial &amp; Climate</div><div class="pills"><span class="pill">QGIS</span><span class="pill">ArcGIS</span><span class="pill">CMIP6</span><span class="pill">GeoPandas</span><span class="pill">PySAL</span><span class="pill">Getis-Ord Gi*</span><span class="pill">Spatial Statistics</span><span class="pill">VIF</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-chart-bar" aria-hidden="true"></i></div><div class="sgt">Analytics &amp; Visualization</div><div class="pills"><span class="pill">Power BI</span><span class="pill">EDA</span><span class="pill">Statistical Modeling</span><span class="pill">Matplotlib</span></div></div>
-      <div class="sg"><div class="sgico"><i class="fas fa-database" aria-hidden="true"></i></div><div class="sgt">Data &amp; Infrastructure</div><div class="pills"><span class="pill">Neo4j</span><span class="pill">Knowledge Graphs</span><span class="pill">PostgreSQL</span><span class="pill">Redis</span><span class="pill">Celery</span><span class="pill">Docker</span><span class="pill">GitHub Actions</span><span class="pill">Data Pipelines</span></div></div>
+      <div class="sg"><div class="sgico"><i class="fas fa-database" aria-hidden="true"></i></div><div class="sgt">Data &amp; Infrastructure</div><div class="pills"><span class="pill">Neo4j</span><span class="pill">Knowledge Graphs</span><span class="pill">PostgreSQL</span><span class="pill">SQLGlot</span><span class="pill">Pandera</span><span class="pill">Redis</span><span class="pill">Celery</span><span class="pill">Docker</span><span class="pill">GitHub Actions</span><span class="pill">Data Pipelines</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-server" aria-hidden="true"></i></div><div class="sgt">Full-Stack Development</div><div class="pills"><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">FastAPI</span><span class="pill">HTML5 Canvas</span><span class="pill">REST APIs</span></div></div>
       <div class="sg"><div class="sgico"><i class="fas fa-lightbulb" aria-hidden="true"></i></div><div class="sgt">Explainability &amp; Ethics</div><div class="pills"><span class="pill">SHAP</span><span class="pill">Interpretable ML</span><span class="pill">VIF / Multicollinearity</span></div></div>
     </div>
@@ -630,7 +605,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
       <p class="slead">Click any card to explore the full architecture, results, and impact. Filter by domain below.</p>
     </div>
     <div class="pfilt" role="group" aria-label="Filter projects by domain">
-      <button class="pfbtn act" data-f="all" aria-pressed="true">All (7)</button>
+      <button class="pfbtn act" data-f="all" aria-pressed="true">All (9)</button>
       <button class="pfbtn" data-f="cv" aria-pressed="false">Computer Vision</button>
       <button class="pfbtn" data-f="tool" aria-pressed="false">AI Tooling</button>
       <button class="pfbtn" data-f="llm" aria-pressed="false">LLM Systems</button>
@@ -640,19 +615,23 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     </div>
     <div class="pgrid rg" id="pgrid">
 
-      <div class="pcard" data-f="tool" data-i="0" tabindex="0" role="button" aria-label="Open details for Automatic Labelling, PoleAnnotator AI"><div class="ptop"></div><div class="pbody"><div class="pidx">01</div><div class="pcat">Computer Vision · Human-in-the-Loop AI · Foundation Models</div><div class="ptitle">Automatic Labelling — PoleAnnotator AI, a Local OBB Auto-Annotation Platform</div><div class="pmets"><span class="pmet">6-Stage Pipeline</span><span class="pmet">DINO → SAM 3 → Qwen3-VL</span><span class="pmet">Fully Local</span></div><div class="pdesc">A local auto-labelling platform that composes three foundation models and then grades its own confidence — routing every oriented-box candidate to Accept, Review or Reject so annotators get a review queue instead of an audit queue.</div><div class="ptags"><span class="ptag">Grounding DINO</span><span class="ptag">SAM 3</span><span class="ptag">Qwen3-VL-8B</span><span class="ptag">FastAPI</span><span class="ptag">Canvas SPA</span><span class="ptag">Docker</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🏷️ Auto-Label</span></div></div></div>
+      <div class="pcard" data-f="llm" data-i="0" tabindex="0" role="button" aria-label="Open details for DataPilot"><div class="ptop"></div><div class="pbody"><div class="pidx">01</div><div class="pcat">Agentic AI · Text-to-SQL · Data Governance</div><div class="ptitle">DataPilot — Governed AI Data Analyst Agent</div><div class="pmets"><span class="pmet">LangGraph Agent</span><span class="pmet">Read-only SQL</span><span class="pmet">MCP Server</span></div><div class="pdesc">An AI data analyst that turns messy CSV and Excel files into documented PostgreSQL tables through approval-based cleaning, then answers natural-language questions with validated, read-only SQL.</div><div class="ptags"><span class="ptag">LangGraph</span><span class="ptag">SQLGlot</span><span class="ptag">Pandera</span><span class="ptag">PostgreSQL</span><span class="ptag">MCP</span><span class="ptag">FastAPI</span><span class="ptag">React</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge live">In progress</span></div></div></div>
 
-      <div class="pcard" data-f="cv" data-i="1" tabindex="0" role="button" aria-label="Open details for Utility Pole and Wire Detection"><div class="ptop"></div><div class="pbody"><div class="pidx">02</div><div class="pcat">Computer Vision · Infrastructure Monitoring · Active Learning</div><div class="ptitle">Utility Pole &amp; Wire Detection — Geometric Characterization from Street-Level Imagery</div><div class="pmets"><span class="pmet">mAP@50: 0.95</span><span class="pmet">Precision: 0.92</span><span class="pmet">Recall: 0.90</span></div><div class="pdesc">YOLOv8-OBB pipeline that turns street-level imagery into structural measurements — estimating pole height and lean angle from oriented-box geometry, with tiled inference and active learning targeting the small-distant-pole failure mode.</div><div class="ptags"><span class="ptag">YOLOv8-OBB</span><span class="ptag">Grounding DINO</span><span class="ptag">SAM</span><span class="ptag">Active Learning</span><span class="ptag">Tiled Inference</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🗼 Infra CV</span></div></div></div>
+      <div class="pcard" data-f="tool" data-i="1" tabindex="0" role="button" aria-label="Open details for Automatic Labelling, PoleAnnotator AI"><div class="ptop"></div><div class="pbody"><div class="pidx">02</div><div class="pcat">Computer Vision · Human-in-the-Loop AI · Foundation Models</div><div class="ptitle">Automatic Labelling — PoleAnnotator AI, a Local OBB Auto-Annotation Platform</div><div class="pmets"><span class="pmet">6-Stage Pipeline</span><span class="pmet">DINO → SAM 3 → Qwen3-VL</span><span class="pmet">Fully Local</span></div><div class="pdesc">A local auto-labelling platform that composes three foundation models and then grades its own confidence — routing every oriented-box candidate to Accept, Review or Reject so annotators get a review queue instead of an audit queue.</div><div class="ptags"><span class="ptag">Grounding DINO</span><span class="ptag">SAM 3</span><span class="ptag">Qwen3-VL-8B</span><span class="ptag">FastAPI</span><span class="ptag">Canvas SPA</span><span class="ptag">Docker</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🏷️ Auto-Label</span></div></div></div>
 
-      <div class="pcard" data-f="cv" data-i="2" tabindex="0" role="button" aria-label="Open details for Microplastic Segmentation network"><div class="ptop"></div><div class="pbody"><div class="pidx">03</div><div class="pcat">Deep Learning · Computer Vision · Environmental AI</div><div class="ptitle">EfficientNetV2-Based Stage-Adaptive Attention Network for Microplastic Segmentation</div><div class="pmets"><span class="pmet">mIoU: 0.8248</span><span class="pmet">Dice: 0.7932</span><span class="pmet">#1 vs Baselines</span></div><div class="pdesc">Stage-adaptive encoder–decoder with EfficientNetV2-B3, multi-resolution feature fusion, and hybrid loss functions to tackle extreme class imbalance and multi-scale variability in microplastic microscopy images.</div><div class="ptags"><span class="ptag">EfficientNetV2-B3</span><span class="ptag">MRFM</span><span class="ptag">Attention</span><span class="ptag">TensorFlow</span><span class="ptag">Hybrid Loss</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">⭐ 1 · 🍴 1</span></div></div></div>
+      <div class="pcard" data-f="cv" data-i="2" tabindex="0" role="button" aria-label="Open details for Utility Pole and Wire Detection"><div class="ptop"></div><div class="pbody"><div class="pidx">03</div><div class="pcat">Computer Vision · Infrastructure Monitoring · Active Learning</div><div class="ptitle">Utility Pole &amp; Wire Detection — Geometric Characterization from Street-Level Imagery</div><div class="pmets"><span class="pmet">mAP@50: 0.95</span><span class="pmet">Precision: 0.92</span><span class="pmet">Recall: 0.90</span></div><div class="pdesc">YOLOv8-OBB pipeline that turns street-level imagery into structural measurements — estimating pole height and lean angle from oriented-box geometry, with tiled inference and active learning targeting the small-distant-pole failure mode.</div><div class="ptags"><span class="ptag">YOLOv8-OBB</span><span class="ptag">Grounding DINO</span><span class="ptag">SAM</span><span class="ptag">Active Learning</span><span class="ptag">Tiled Inference</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🗼 Infra CV</span></div></div></div>
 
-      <div class="pcard" data-f="causal" data-i="3" tabindex="0" role="button" aria-label="Open details for ElectricAI platform"><div class="ptop"></div><div class="pbody"><div class="pidx">04</div><div class="pcat">Causal Inference · Time-Series Forecasting · Agentic RAG</div><div class="ptitle">ElectricAI — Energy Cost Intelligence &amp; Predictive Analytics Platform</div><div class="pmets"><span class="pmet">Double ML</span><span class="pmet">3-Model Benchmark</span><span class="pmet">Full-Stack</span></div><div class="pdesc">Full-stack platform answering why bills move, not just that they will — Double ML elasticity estimates that control for weather confounding, a three-family forecast benchmark, and an agentic RAG layer with claim validation.</div><div class="ptags"><span class="ptag">DoWhy</span><span class="ptag">EconML</span><span class="ptag">LangGraph</span><span class="ptag">LangChain</span><span class="ptag">FastAPI</span><span class="ptag">React/TypeScript</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">⚡ ElectricAI</span></div></div></div>
+      <div class="pcard" data-f="cv" data-i="3" tabindex="0" role="button" aria-label="Open details for Microplastic Segmentation network"><div class="ptop"></div><div class="pbody"><div class="pidx">04</div><div class="pcat">Deep Learning · Computer Vision · Environmental AI</div><div class="ptitle">EfficientNetV2-Based Stage-Adaptive Attention Network for Microplastic Segmentation</div><div class="pmets"><span class="pmet">mIoU: 0.8248</span><span class="pmet">Dice: 0.7932</span><span class="pmet">#1 vs Baselines</span></div><div class="pdesc">Stage-adaptive encoder–decoder with EfficientNetV2-B3, multi-resolution feature fusion, and hybrid loss functions to tackle extreme class imbalance and multi-scale variability in microplastic microscopy images.</div><div class="ptags"><span class="ptag">EfficientNetV2-B3</span><span class="ptag">MRFM</span><span class="ptag">Attention</span><span class="ptag">TensorFlow</span><span class="ptag">Hybrid Loss</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">📄 Submitted</span></div></div></div>
 
-      <div class="pcard" data-f="llm" data-i="4" tabindex="0" role="button" aria-label="Open details for DisasterAI"><div class="ptop"></div><div class="pbody"><div class="pidx">05</div><div class="pcat">Multimodal AI · LLM Systems · Computer Vision</div><div class="ptitle">DisasterAI: Automated Damage Assessment &amp; Report Generation System</div><div class="pmets"><span class="pmet">Fully Offline</span><span class="pmet">Qwen via Ollama</span><span class="pmet">6-Section Reports</span></div><div class="pdesc">Privacy-preserving multimodal AI system that fuses satellite imagery analysis with a local LLM to generate structured, insurance-style disaster damage reports end-to-end — no cloud dependency.</div><div class="ptags"><span class="ptag">Qwen / Ollama</span><span class="ptag">OpenCV</span><span class="ptag">Streamlit</span><span class="ptag">Prompt Engineering</span><span class="ptag">Python</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🛰️ Disaster AI</span></div></div></div>
+      <div class="pcard" data-f="causal" data-i="4" tabindex="0" role="button" aria-label="Open details for ElectricAI platform"><div class="ptop"></div><div class="pbody"><div class="pidx">05</div><div class="pcat">Causal Inference · Time-Series Forecasting · Agentic RAG</div><div class="ptitle">ElectricAI — Energy Cost Intelligence &amp; Predictive Analytics Platform</div><div class="pmets"><span class="pmet">Double ML</span><span class="pmet">3-Model Benchmark</span><span class="pmet">Full-Stack</span></div><div class="pdesc">Full-stack platform answering why bills move, not just that they will — Double ML elasticity estimates that control for weather confounding, a three-family forecast benchmark, and an agentic RAG layer with claim validation.</div><div class="ptags"><span class="ptag">DoWhy</span><span class="ptag">EconML</span><span class="ptag">LangGraph</span><span class="ptag">LangChain</span><span class="ptag">FastAPI</span><span class="ptag">React/TypeScript</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge live">In progress</span></div></div></div>
 
-      <div class="pcard" data-f="climate" data-i="5" tabindex="0" role="button" aria-label="Open details for Multi-Hazard Climate Risk Modeling"><div class="ptop"></div><div class="pbody"><div class="pidx">06</div><div class="pcat">Machine Learning · Geospatial Analytics · Climate Risk</div><div class="ptitle">Multi-Hazard Climate Risk Modeling under CMIP6 Scenarios</div><div class="pmets"><span class="pmet">13-Model Ensemble</span><span class="pmet">4 Hazards</span><span class="pmet">SSP1–SSP5</span></div><div class="pdesc">Multi-hazard susceptibility models (flood, drought, wildfire, landslide) using Random Forest &amp; XGBoost on CMIP6 projections with SHAP interpretability and compound hazard hotspot identification.</div><div class="ptags"><span class="ptag">XGBoost</span><span class="ptag">SHAP</span><span class="ptag">CMIP6</span><span class="ptag">VIF</span><span class="ptag">Geospatial</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🌍 Climate</span></div></div></div>
+      <div class="pcard" data-f="llm" data-i="5" tabindex="0" role="button" aria-label="Open details for DisasterAI"><div class="ptop"></div><div class="pbody"><div class="pidx">06</div><div class="pcat">Multimodal AI · LLM Systems · Computer Vision</div><div class="ptitle">DisasterAI: Automated Damage Assessment &amp; Report Generation System</div><div class="pmets"><span class="pmet">Fully Offline</span><span class="pmet">Qwen via Ollama</span><span class="pmet">6-Section Reports</span></div><div class="pdesc">Privacy-preserving multimodal AI system that fuses satellite imagery analysis with a local LLM to generate structured, insurance-style disaster damage reports end-to-end — no cloud dependency.</div><div class="ptags"><span class="ptag">Qwen / Ollama</span><span class="ptag">OpenCV</span><span class="ptag">Streamlit</span><span class="ptag">Prompt Engineering</span><span class="ptag">Python</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🛰️ Disaster AI</span></div></div></div>
 
-      <div class="pcard" data-f="xai" data-i="6" tabindex="0" role="button" aria-label="Open details for Energy Burden Prediction"><div class="ptop"></div><div class="pbody"><div class="pidx">07</div><div class="pcat">Machine Learning · Explainable AI · Socio-economic Analytics</div><div class="ptitle">Energy Burden Prediction using Interpretable Machine Learning</div><div class="pmets"><span class="pmet">R² = 0.94</span><span class="pmet">SHAP</span><span class="pmet">ACS Dataset</span></div><div class="pdesc">Ensemble models predicting census tract-level energy burden from socio-demographic &amp; housing data. SHAP revealed education and housing characteristics as key drivers beyond income.</div><div class="ptags"><span class="ptag">Random Forest</span><span class="ptag">XGBoost</span><span class="ptag">SHAP</span><span class="ptag">ACS</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">💡 XAI</span></div></div></div>
+      <div class="pcard" data-f="climate" data-i="6" tabindex="0" role="button" aria-label="Open details for Multi-Hazard Climate Risk Modeling"><div class="ptop"></div><div class="pbody"><div class="pidx">07</div><div class="pcat">Machine Learning · Geospatial Analytics · Climate Risk</div><div class="ptitle">Multi-Hazard Climate Risk Modeling under CMIP6 Scenarios</div><div class="pmets"><span class="pmet">13-Model Ensemble</span><span class="pmet">4 Hazards</span><span class="pmet">SSP1–SSP5</span></div><div class="pdesc">Multi-hazard susceptibility models (flood, drought, wildfire, landslide) using Random Forest &amp; XGBoost on CMIP6 projections with SHAP interpretability and compound hazard hotspot identification.</div><div class="ptags"><span class="ptag">XGBoost</span><span class="ptag">SHAP</span><span class="ptag">CMIP6</span><span class="ptag">VIF</span><span class="ptag">Geospatial</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">🌍 Climate</span></div></div></div>
+
+      <div class="pcard" data-f="xai" data-i="7" tabindex="0" role="button" aria-label="Open details for Energy Burden Prediction"><div class="ptop"></div><div class="pbody"><div class="pidx">08</div><div class="pcat">Machine Learning · Explainable AI · Socio-economic Analytics</div><div class="ptitle">Energy Burden Prediction using Interpretable Machine Learning</div><div class="pmets"><span class="pmet">R² = 0.94</span><span class="pmet">SHAP</span><span class="pmet">ACS Dataset</span></div><div class="pdesc">Ensemble models predicting census tract-level energy burden from socio-demographic &amp; housing data. SHAP revealed education and housing characteristics as key drivers beyond income.</div><div class="ptags"><span class="ptag">Random Forest</span><span class="ptag">XGBoost</span><span class="ptag">SHAP</span><span class="ptag">ACS</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge">💡 XAI</span></div></div></div>
+
+      <div class="pcard" data-f="climate" data-i="8" tabindex="0" role="button" aria-label="Open details for Environmental Justice Analytics"><div class="ptop"></div><div class="pbody"><div class="pidx">09</div><div class="pcat">Geospatial Analytics · Spatial Statistics · Environmental Justice</div><div class="ptitle">Environmental Justice Analytics &amp; Geospatial Screening Platform</div><div class="pmets"><span class="pmet">NJ + NY Tracts</span><span class="pmet">2020–2023</span><span class="pmet">Getis-Ord Gi*</span></div><div class="pdesc">Census-tract screening that joins EPA, Census ACS and CDC PLACES data into environmental-burden and community-vulnerability scores, with uncertainty ranges and year-by-year hotspot checks.</div><div class="ptags"><span class="ptag">GeoPandas</span><span class="ptag">PySAL</span><span class="ptag">Kernel Density</span><span class="ptag">EPA TRI</span><span class="ptag">Census ACS</span></div><div class="pfoot"><span class="pcta"><i class="fas fa-expand-alt" aria-hidden="true"></i> Full Details <i class="fas fa-arrow-right" aria-hidden="true"></i></span><span class="badge live">In progress</span></div></div></div>
 
     </div>
     <div class="pnone" id="pnone">No projects in this category yet.</div>
@@ -664,13 +643,18 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     <div class="shd" data-n="05">
       <div class="stag">05 — Publications</div>
       <h2>Research Publications</h2>
-      <p class="slead">Peer-reviewed and preprint work spanning climate hazard modeling, security, real estate analytics, and healthcare AI.</p>
+      <p class="slead">Peer-reviewed, preprint and submitted work spanning environmental AI, climate hazard modeling, agriculture, transportation, security and healthcare AI.</p>
     </div>
     <div class="pubs rg">
+      <div class="pgrp">Submitted Manuscripts</div>
+      <div class="pub sub"><div><span class="pstat">Submitted</span><div class="pvn">Machine Vision and Applications</div><div class="ptit">EfficientNetV2-Based Stage-Adaptive Attention Network for Microplastic Segmentation</div><div class="pdsc">Stage-adaptive encoder–decoder on an EfficientNetV2 backbone with multi-resolution feature fusion and attention, for segmenting microplastics in microscopy images.</div></div></div>
+      <div class="pub sub"><div><span class="pstat">Submitted</span><div class="pvn">Computers and Electronics in Agriculture</div><div class="ptit">Marginal Coverage Hides Conditional Failure: Conformal Prediction Intervals for County Maize Yield under Compound Drought and Heat</div><div class="pdsc">County-level maize-yield prediction across the U.S. Corn Belt, evaluating neural conditional quantile regression and adaptive conformal prediction with leave-one-state-out validation.</div></div></div>
+      <div class="pub sub"><div><span class="pstat">Submitted · awaiting editorial approval</span><div class="pvn">IEEE Transactions on Intelligent Transportation Systems</div><div class="ptit">Driver and Courier Account Misuse on Ride-Hailing and Delivery Platforms: A Survey of Evidence, Detection Approaches, and Open Problems</div><div class="pdsc">Survey of the evidence on driver and courier account misuse, the approaches used to detect it, and the open research problems.</div></div></div>
+      <div class="pgrp next">Published &amp; Preprints</div>
       <div class="pub"><div class="pyr">2026</div><div><div class="pvn">Natural Hazards · Vol. 122, No. 14, Article 542</div><div class="ptit">Compound Multi-Hazard Assessment under CMIP6 Climate Scenarios: Tracking Seasonal Flood-Landslide and Drought-Fire Interactions Across Nepal</div><div class="pdsc">Journal article extending a 13-model CMIP6 ensemble framework to track compound flood-landslide and drought-fire hazard interactions across Nepal under multiple emission scenarios.</div><a href="https://link.springer.com/article/10.1007/s11069-026-08310-7" target="_blank" rel="noopener" class="plink"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View Paper</a></div></div>
-      <div class="pub"><div class="pyr">2026</div><div><div class="pvn">ResearchSquare · Preprint</div><div class="ptit">Speak Safe: An AI System for Robust Voice Authentication with Deepfake Detection and Noise Reduction</div><div class="pdsc">Proposed an AI system combining voice authentication, deepfake detection, and noise reduction for robust speaker verification.</div><a href="https://scholar.google.com/scholar?q=%22Speak+Safe%22+voice+authentication+deepfake+detection+noise+reduction+Duddukunta" target="_blank" rel="noopener" class="plink"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Find on Google Scholar</a></div></div>
-      <div class="pub"><div class="pyr">2023</div><div><div class="pvn">Springer Conference</div><div class="ptit">Predicting Real Estate Price: A Comparative Analysis of Linear Regression and Support Vector Machine</div><div class="pdsc">Evaluated predictive accuracy and generalization of regression vs SVM across housing market datasets.</div></div></div>
-      <div class="pub"><div class="pyr">2023</div><div><div class="pvn">IEEE Conference (ASIANCON)</div><div class="ptit">Enhancing Web Security Through Machine Learning: A Random Forest Approach to Malicious URL Detection</div><div class="pdsc">Random Forest classifier achieving high accuracy distinguishing phishing and malware URLs from benign ones.</div></div></div>
+      <div class="pub"><div class="pyr">2026</div><div><div class="pvn">ResearchSquare · Preprint</div><div class="ptit">Speak Safe: An AI System for Robust Voice Authentication with Deepfake Detection and Noise Reduction</div><div class="pdsc">Proposed an AI system combining voice authentication, deepfake detection, and noise reduction for robust speaker verification.</div><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=077pl3oAAAAJ&amp;citation_for_view=077pl3oAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener" class="plink"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View on Google Scholar</a></div></div>
+      <div class="pub"><div class="pyr">2024</div><div><div class="pvn">Congress on Control, Robotics, and Mechatronics · Springer</div><div class="ptit">Predicting Real Estate Price: A Comparative Analysis of Linear Regression and Support Vector Machine</div><div class="pdsc">Evaluated predictive accuracy and generalization of regression vs SVM across housing market datasets.</div></div></div>
+      <div class="pub"><div class="pyr">2024</div><div><div class="pvn">IEEE · 4th Asian Conference on Innovation in Technology (ASIANCON)</div><div class="ptit">Enhancing Web Security Through Machine Learning: A Random Forest Approach to Malicious URL Detection</div><div class="pdsc">Random Forest classifier achieving high accuracy distinguishing phishing and malware URLs from benign ones.</div></div></div>
       <div class="pub"><div class="pyr">2023</div><div><div class="pvn">Journal of Chemical Health Risks · Vol. 13, No. 6</div><div class="ptit">Ovarian Cancer Subtypes Reimagined: Leveraging CNNs for Advanced Classification and Outlier Detection</div><div class="pdsc">CNN approach to classify ovarian cancer subtypes and detect outliers from medical imaging, improving diagnostic precision.</div></div></div>
     </div>
   </div>
@@ -681,9 +665,10 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     <div class="shd" data-n="06">
       <div class="stag">06 — Certifications</div>
       <h2>Credentials</h2>
-      <p class="slead">Formal training across data science, transportation analytics, and visualization.</p>
+      <p class="slead">Formal training across data science, utility ratemaking, transportation analytics, and visualization.</p>
     </div>
     <div class="cgrid rg">
+      <div class="ccard"><div class="cico"><i class="fas fa-bolt" aria-hidden="true"></i></div><div><div class="cnm">Rate School — Utility Ratemaking</div><div class="ciss">CESAC Professional Development Program</div></div></div>
       <div class="ccard"><div class="cico"><i class="fas fa-route" aria-hidden="true"></i></div><div><div class="cnm">Explorer Transportation Data Science</div><div class="ciss">Northeast Big Data Innovation Hub</div></div></div>
       <div class="ccard"><div class="cico"><i class="fab fa-python" aria-hidden="true"></i></div><div><div class="cnm">Python for Data Science</div><div class="ciss">NPTEL</div></div></div>
       <div class="ccard"><div class="cico"><i class="fas fa-database" aria-hidden="true"></i></div><div><div class="cnm">Database Management Systems</div><div class="ciss">NPTEL</div></div></div>
@@ -700,13 +685,13 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
     </div>
     <div class="ctwr rg">
       <div>
-        <div class="ctxt"><p>Open to research collaborations, data science roles, and conversations about AI, sustainability, or applied ML. Reach out anytime.</p></div>
+        <div class="ctxt"><p>I'm looking for full-time Data Scientist and ML Engineer roles and PhD positions starting January 2027, and I'm always open to research collaborations. Email is the fastest way to reach me.</p></div>
         <div class="clinks">
           <a href="mailto:dukarthikreddy@gmail.com" class="clink"><div class="clico"><i class="fas fa-envelope" aria-hidden="true"></i></div><div><div class="cllbl">Email</div><div class="clval">dukarthikreddy@gmail.com</div></div></a>
           <a href="tel:+15516553340" class="clink"><div class="clico"><i class="fas fa-phone" aria-hidden="true"></i></div><div><div class="cllbl">Phone</div><div class="clval">+1 551-655-3340</div></div></a>
           <a href="https://github.com/Karthikreddy1010" target="_blank" rel="noopener" class="clink"><div class="clico"><i class="fab fa-github" aria-hidden="true"></i></div><div><div class="cllbl">GitHub</div><div class="clval">github.com/Karthikreddy1010</div></div></a>
           <a href="https://linkedin.com/in/karthik-reddy-duddukunta-220b74265/" target="_blank" rel="noopener" class="clink"><div class="clico"><i class="fab fa-linkedin-in" aria-hidden="true"></i></div><div><div class="cllbl">LinkedIn</div><div class="clval">Connect on LinkedIn</div></div></a>
-          <a href="https://scholar.google.com/scholar?q=Karthik+Reddy+Duddukunta" target="_blank" rel="noopener" class="clink"><div class="clico"><i class="fas fa-book-open" aria-hidden="true"></i></div><div><div class="cllbl">Google Scholar</div><div class="clval">View publications</div></div></a>
+          <a href="https://scholar.google.com/citations?user=077pl3oAAAAJ" target="_blank" rel="noopener" class="clink"><div class="clico"><i class="fas fa-book-open" aria-hidden="true"></i></div><div><div class="cllbl">Google Scholar</div><div class="clval">Google Scholar profile</div></div></a>
         </div>
       </div>
       <div class="cright">
@@ -714,7 +699,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
         <ul class="svcs">
           <li><i class="fas fa-gavel" aria-hidden="true"></i><div><strong>Hackathon Judge</strong><br>TRAVEL-WIZARD: Designing the Future of Conversational Travel</div></li>
           <li><i class="fas fa-users" aria-hidden="true"></i><div><strong>Conference Representative</strong><br>NJLM Conference — presented CESAC sustainability analytics research to policymakers and industry stakeholders</div></li>
-          <li><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i><div><strong>Research Mentor</strong><br>Guiding 10+ students on ML, data analytics, and AI projects; leading 5 master's-level research teams</div></li>
+          <li><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i><div><strong>Research Mentor</strong><br>Mentoring 5+ high school and graduate students on ML, data analytics, and AI projects; leading 5 master's-level research teams</div></li>
         </ul>
       </div>
     </div>
@@ -724,7 +709,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
 <footer>
   <div class="fi">
     <span class="fb">Karthik Reddy Duddukunta</span>
-    <span>© 2026 · Built with care</span>
+    <span>© 2026 Karthik Reddy Duddukunta</span>
     <div class="fls">
       <a href="#about">About</a><a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
@@ -738,7 +723,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
   <div class="dhdr">
     <div class="dnav">
       <button class="dnbtn" id="pb" aria-label="Previous project" onclick="shiftM(-1)"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-      <span class="dctr" id="dctr">1 / 7</span>
+      <span class="dctr" id="dctr">1 / 9</span>
       <button class="dnbtn" id="nb" aria-label="Next project" onclick="shiftM(1)"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
     </div>
     <button class="dclose" aria-label="Close project details" onclick="closeM()"><i class="fas fa-times" aria-hidden="true"></i></button>
@@ -757,6 +742,36 @@ footer{background:var(--ink);color:rgba(255,255,255,.44);padding:2.4rem 0;font-s
 
 <script>
 const P=[
+
+  // 0 — DataPilot (in progress)
+  {f:'llm',
+   cat:'Agentic AI · Text-to-SQL · Data Governance',
+   title:'DataPilot — Governed AI Data Analyst Agent',
+   mets:[{v:'In progress',l:'Status'},{v:'LangGraph',l:'Text-to-SQL Agent'},{v:'MCP',l:'Governed Tools'}],
+   tags:['Python','FastAPI','React','TypeScript','LangGraph','LangChain','PostgreSQL','SQLGlot','Pandera','MCP','Ollama','Docker'],
+   tabs:{
+    'Overview':`<div class="dsec"><div class="dsttl">Problem Statement</div><p class="dtxt">Most business data still lives in messy CSV and Excel files: inconsistent headers, mixed types, duplicates and undocumented columns. Asking an LLM questions about that data directly is risky. It can write SQL that runs but answers the wrong question, touch data it should only read, or compute the same metric three different ways.</p></div>
+<div class="dsec"><div class="dsttl">Approach</div><p class="dtxt">DataPilot is a <strong>governed</strong> AI data analyst. It first turns raw files into documented PostgreSQL tables through auditable, approval-based cleaning, so a human signs off on every change. It then answers natural-language questions with a LangGraph Text-to-SQL agent that retrieves the relevant schema, validates its SQL, runs it read-only, checks the result for semantic sense, and repairs its own errors within a fixed budget.</p></div>`,
+    'Architecture':`<div class="dsec"><div class="dsttl">Components</div><ul class="dlist">
+<li><strong>Data onboarding</strong> — profiles uploaded CSV and Excel files, proposes cleaning steps and schema documentation, and applies them only after approval, keeping an auditable change log</li>
+<li><strong>Text-to-SQL agent (LangGraph)</strong> — schema retrieval, SQL generation, validation with SQLGlot, read-only execution, semantic checks on the result, and bounded self-repair when a query fails</li>
+<li><strong>Data-quality contracts</strong> — Pandera schemas describe what each cleaned table must satisfy</li>
+<li><strong>Semantic layer</strong> — shared definitions of business metrics so every question uses the same formula</li>
+<li><strong>MCP server</strong> — exposes governed data-querying tools to other agents with SQL validation, read-only database permissions, resource limits and audit logging</li>
+<li><strong>Self-hosted or cloud LLMs</strong> — runs with local models through Ollama as well as hosted providers</li>
+</ul></div>`,
+    'Status':`<div class="dsec"><div class="dsttl">Where It Stands</div><p class="dtxt">DataPilot is under active development. The data-onboarding workflow and the Text-to-SQL agent are being built now; the shared semantic layer, conversational dashboard generation and the MCP server are designed and next in line.</p></div>
+<div class="dsec"><div class="dsttl">Planned Evaluation</div><ul class="dlist">
+<li><strong>Execution accuracy</strong> — does the generated SQL return the right answer?</li>
+<li><strong>Latency</strong> — end-to-end time from question to answer</li>
+<li><strong>Query cost</strong> — tokens and database work spent per question</li>
+</ul></div>`,
+    'Stack':`<div class="dsec"><div class="dsttl">Technologies Used</div><div class="dsg">
+<div class="dsi"><i class="fas fa-circle"></i>Python</div><div class="dsi"><i class="fas fa-circle"></i>LangGraph</div><div class="dsi"><i class="fas fa-circle"></i>LangChain</div><div class="dsi"><i class="fas fa-circle"></i>FastAPI</div><div class="dsi"><i class="fas fa-circle"></i>React</div><div class="dsi"><i class="fas fa-circle"></i>TypeScript</div><div class="dsi"><i class="fas fa-circle"></i>PostgreSQL</div><div class="dsi"><i class="fas fa-circle"></i>SQLGlot</div><div class="dsi"><i class="fas fa-circle"></i>Pandera</div><div class="dsi"><i class="fas fa-circle"></i>MCP</div><div class="dsi"><i class="fas fa-circle"></i>Ollama</div><div class="dsi"><i class="fas fa-circle"></i>Docker</div>
+</div></div>
+<div class="dsec"><div class="dsttl">Links</div><div class="dlnks"><button onclick="closeM()" class="dlb o"><i class="fas fa-arrow-left"></i> Back</button></div></div>`
+   }},
+
   // 0 — Automatic Labelling (PoleAnnotator AI)
   {f:'tool',
    cat:'Computer Vision · Human-in-the-Loop AI · Foundation Models',
@@ -1082,6 +1097,31 @@ const P=[
 <div class="dsi"><i class="fas fa-circle"></i>Python</div><div class="dsi"><i class="fas fa-circle"></i>XGBoost</div><div class="dsi"><i class="fas fa-circle"></i>Random Forest</div><div class="dsi"><i class="fas fa-circle"></i>SHAP</div><div class="dsi"><i class="fas fa-circle"></i>Pandas</div><div class="dsi"><i class="fas fa-circle"></i>Scikit-learn</div><div class="dsi"><i class="fas fa-circle"></i>Matplotlib</div><div class="dsi"><i class="fas fa-circle"></i>Jupyter</div>
 </div></div>
 <div class="dsec"><div class="dsttl">Links</div><div class="dlnks"><a href="https://github.com/Karthikreddy1010" target="_blank" class="dlb p"><i class="fab fa-github"></i> GitHub</a><button onclick="closeM()" class="dlb o"><i class="fas fa-arrow-left"></i> Back</button></div></div>`
+   }},
+
+  // 8 — Environmental Justice Analytics
+  {f:'climate',
+   cat:'Geospatial Analytics · Spatial Statistics · Environmental Justice',
+   title:'Environmental Justice Analytics & Geospatial Screening Platform',
+   mets:[{v:'NJ + NY',l:'Census Tracts'},{v:'2020–2023',l:'Study Years'},{v:'Gi*',l:'Hotspot Analysis'}],
+   tags:['Python','GeoPandas','PySAL','SQLite','GeoJSON','Getis-Ord Gi*','Kernel Density','EPA TRI','Census ACS','CDC PLACES'],
+   tabs:{
+    'Overview':`<div class="dsec"><div class="dsttl">Problem Statement</div><p class="dtxt">Environmental burdens such as toxic releases, poor air quality and unsafe drinking water are not spread evenly, and the communities that carry most of them are often the least able to absorb the health effects. Screening for them means joining many public datasets that use different geographies, years and coverage, which is easy to get subtly wrong.</p></div>
+<div class="dsec"><div class="dsttl">Solution</div><p class="dtxt">A census-tract-level screening workflow for New Jersey and New York, 2020–2023, that integrates EPA (TRI, AQS, SDWA), Census ACS, CDC PLACES and related public data, and scores each tract on environmental burden and community vulnerability.</p></div>`,
+    'Methods':`<div class="dsec"><div class="dsttl">Scoring</div><ul class="dlist">
+<li><strong>Percentile-based scores</strong> for environmental burden and community vulnerability</li>
+<li><strong>Explicit data-coverage rules</strong>, so tracts with missing inputs are flagged rather than silently scored</li>
+<li><strong>Alternative weighting scenarios and uncertainty ranges</strong>, so rankings are reported with how much they move under reasonable choices</li>
+</ul></div>
+<div class="dsec"><div class="dsttl">Spatial Statistics</div><ul class="dlist">
+<li><strong>Getis-Ord Gi*</strong> hotspot analysis and <strong>kernel density</strong> estimation on Toxic Release Inventory (TRI) chemical releases</li>
+<li><strong>Year-by-year checks</strong> instead of a single pooled map, to test whether a hotspot is stable</li>
+</ul></div>`,
+    'Findings':`<div class="dsec"><div class="dsttl">Key Result</div><p class="dtxt">The New Jersey TRI hotspot pattern appeared in <strong>2021 and 2023 but not in 2020 or 2022</strong>. A map pooled across years would have shown it as persistent; checking each year separately shows it is not.</p></div>`,
+    'Stack':`<div class="dsec"><div class="dsttl">Technologies Used</div><div class="dsg">
+<div class="dsi"><i class="fas fa-circle"></i>Python</div><div class="dsi"><i class="fas fa-circle"></i>GeoPandas</div><div class="dsi"><i class="fas fa-circle"></i>PySAL</div><div class="dsi"><i class="fas fa-circle"></i>SQLite</div><div class="dsi"><i class="fas fa-circle"></i>GeoJSON</div><div class="dsi"><i class="fas fa-circle"></i>EPA Data</div><div class="dsi"><i class="fas fa-circle"></i>Census ACS</div><div class="dsi"><i class="fas fa-circle"></i>CDC PLACES</div>
+</div></div>
+<div class="dsec"><div class="dsttl">Links</div><div class="dlnks"><button onclick="closeM()" class="dlb o"><i class="fas fa-arrow-left"></i> Back</button></div></div>`
    }}
 ];
 
@@ -1255,7 +1295,7 @@ if('IntersectionObserver' in window && !RM){
   revealables.forEach(el => el.classList.add('vis'));
 }
 
-/* ---------------- hero stat counters + skill bars ---------------- */
+/* ---------------- hero stat counters ---------------- */
 function countUp(el){
   const raw = el.dataset.v;
   const m = raw.match(/^([\d.]+)(.*)$/);
@@ -1287,32 +1327,6 @@ if('IntersectionObserver' in window){
 } else {
   statEls.forEach(el => el.textContent = el.dataset.v);
   if(hcard) hcard.classList.add('lit');
-}
-
-/* ---------------- custom cursor ---------------- */
-if(!RM && !COARSE){
-  const cur = document.getElementById('cur'), ring = document.getElementById('ring');
-  let mx = -100, my = -100, rx = -100, ry = -100, moved = false;
-  document.addEventListener('mousemove', e => {
-    mx = e.clientX; my = e.clientY; moved = true;
-    cur.style.transform = `translate3d(${mx}px,${my}px,0) translate(-50%,-50%)`;
-  }, {passive:true});
-  (function animR(){
-    if(moved){
-      rx += (mx - rx) * .13; ry += (my - ry) * .13;
-      ring.style.transform = `translate3d(${rx}px,${ry}px,0) translate(-50%,-50%)`;
-    }
-    requestAnimationFrame(animR);
-  })();
-  const grow = () => { cur.style.width = '5px'; cur.style.height = '5px'; ring.style.width = '46px'; ring.style.height = '46px'; ring.style.opacity = '.7'; };
-  const shrink = () => { cur.style.width = '8px'; cur.style.height = '8px'; ring.style.width = '34px'; ring.style.height = '34px'; ring.style.opacity = '.4'; };
-  document.querySelectorAll('a,button,.pcard,.ec,.ecard,.ccard,.pub,.sg').forEach(el => {
-    el.addEventListener('mouseenter', grow);
-    el.addEventListener('mouseleave', shrink);
-  });
-} else {
-  document.getElementById('cur').remove();
-  document.getElementById('ring').remove();
 }
 
 /* ---------------- card cursor glow + tilt ---------------- */
